@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">Лариса Любонько — webpageliubhome | Сайти-візитівки &amp; Аналітика даних</title>
+  <meta
+    name="description"
+    content="Персональне портфоліо Лариси Любонько: створення адаптивних сайтів-візитівок, лендингів та наочних дашбордів у Power BI та Excel."
+    data-i18n-attr="content:meta.description"
+  />
+
+  <!-- Іконка вкладки браузера (SVG будиночок) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FAF5EF'/%3E%3Cpath d='M6 15.5L16 7l10 8.5' fill='none' stroke='%23C86D44' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M9.5 13.5V24a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V13.5' fill='none' stroke='%233B2F2F' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M13.5 25v-5.5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1V25' fill='none' stroke='%23C86D44' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts з підтримкою кирилиці: Lora (заголовки) + Inter (основний текст) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Перейти до основного вмісту</a>
+
+  <!-- ==================== ХЕДЕР / НАВІГАЦІЯ ==================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="webpageliubhome — на початок сторінки">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <path
+              d="M4 12.6L14 4.5L24 12.6"
+              stroke="#C86D44"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M7 10.6V21C7 21.6 7.5 22 8 22H16.5"
+              stroke="#C86D44"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M21 10.6V15.5"
+              stroke="#C86D44"
+              stroke-width="1.9"
+              stroke-linecap="round"
+            />
+            <path
+              d="M17.2 15.6L23.5 18.6L20.6 19.7L19.4 22.8L17.2 15.6Z"
+              fill="#C86D44"
+              stroke="#C86D44"
+              stroke-width="1.1"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">webpageliubhome</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="site-nav" id="site-nav" aria-label="Основна навігація">
+          <ul class="nav-list">
+            <li><a href="#about" class="nav-link" data-i18n="nav.about">Про мене</a></li>
+            <li><a href="#services" class="nav-link" data-i18n="nav.services">Послуги</a></li>
+            <li><a href="#portfolio" class="nav-link" data-i18n="nav.portfolio">Портфоліо</a></li>
+            <li><a href="#contacts" class="nav-link" data-i18n="nav.contacts">Контакти</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher" role="group" aria-label="Вибір мови / Language switcher">
+          <button
+            type="button"
+            class="lang-btn is-active"
+            data-lang-switch="uk"
+            aria-pressed="true"
+          >
+            UA
+          </button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang-switch="en"
+            aria-pressed="false"
+          >
+            EN
+          </button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Відкрити меню"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== ГОЛОВНИЙ ЕКРАН (HERO) ==================== -->
+    <!--
+      ПІДКАЗКА: Фонове зображення цього блоку (assets/hero-bg.jpg)
+      та напівпрозорий кремовий градієнт задані у styles.css у селекторі .hero
+    -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <p class="eyebrow" data-i18n="hero.badge">ПЕРСОНАЛЬНЕ ПОРТФОЛІО</p>
+          <h1 class="hero-title" id="hero-title">
+            <span data-i18n="hero.firstName">ЛАРИСА</span><br />
+            <span data-i18n="hero.lastName">ЛЮБОНЬКО</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Створення сайтів-візитівок &amp; Аналітика даних
+          </p>
+          <p class="hero-description" data-i18n="hero.description">
+            Допомагаю бізнесу та експертам отримати зрозумілу онлайн-присутність і навести лад у цифрах.
+            Швидкі сайти, лендинги та наочні дашборди.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contacts" class="btn btn-primary" data-i18n="hero.ctaPrimary">
+              Обговорити проєкт
+            </a>
+            <a href="#portfolio" class="btn btn-secondary">
+              <span data-i18n="hero.ctaSecondary">Мої роботи</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ЧИМ Я МОЖУ ДОПОМОГТИ ==================== -->
+    <section class="section section-tinted" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head section-head-center reveal">
+          <p class="section-kicker" data-i18n="services.kicker">ПОСЛУГИ</p>
+          <h2 class="section-title" id="services-title" data-i18n="services.title">
+            Чим я можу допомогти
+          </h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                <rect x="4" y="6" width="28" height="24" rx="4" stroke="currentColor" stroke-width="1.8" />
+                <path d="M4 12.5H32" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="8.5" cy="9.2" r="1.1" fill="currentColor" />
+                <circle cx="12.2" cy="9.2" r="1.1" fill="currentColor" />
+                <circle cx="15.9" cy="9.2" r="1.1" fill="currentColor" />
+                <rect x="8.5" y="16.5" width="9" height="9" rx="1.5" fill="currentColor" opacity="0.16" stroke="currentColor" stroke-width="1.5" />
+                <path d="M21 18H27.5M21 21.5H27.5M21 25H25.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="service-body">
+              <h3 class="card-title" data-i18n="services.web.title">Сайти-візитівки &amp; Лендинги</h3>
+              <p class="card-text" data-i18n="services.web.description">
+                Адаптивні, сучасні сторінки для вашого бізнесу чи особистого бренду. Швидко, без зайвого клопоту.
+              </p>
+              <ul class="tag-list" aria-label="Ключові напрямки">
+                <li class="tag" data-i18n="services.web.tag1">Адаптивний дизайн</li>
+                <li class="tag" data-i18n="services.web.tag2">HTML · CSS · React</li>
+                <li class="tag" data-i18n="services.web.tag3">Швидкий запуск</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card service-card reveal reveal-delay-1">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                <path d="M5 29.5H31" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                <rect x="7" y="21.5" width="4.5" height="8" rx="1.2" fill="currentColor" opacity="0.18" stroke="currentColor" stroke-width="1.5" />
+                <rect x="13.5" y="18" width="4.5" height="11.5" rx="1.2" fill="currentColor" opacity="0.28" stroke="currentColor" stroke-width="1.5" />
+                <rect x="20" y="15" width="4.5" height="14.5" rx="1.2" fill="currentColor" opacity="0.4" stroke="currentColor" stroke-width="1.5" />
+                <rect x="26.5" y="12.5" width="4.5" height="17" rx="1.2" fill="currentColor" opacity="0.55" stroke="currentColor" stroke-width="1.5" />
+                <path d="M6.5 17L13.5 11.5L18.5 14L28.5 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M24.5 6.2H29V10.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="service-body">
+              <h3 class="card-title" data-i18n="services.data.title">Аналітика &amp; Дашборди</h3>
+              <p class="card-text" data-i18n="services.data.description">
+                Перетворюю заплутані таблиці на зрозумілі звіти у Power BI та Excel для впевнених рішень.
+              </p>
+              <ul class="tag-list" aria-label="Ключові інструменти">
+                <li class="tag">Power BI</li>
+                <li class="tag">Excel</li>
+                <li class="tag" data-i18n="services.data.tag3">Очищення та структура</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ПРО МЕНЕ ==================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-layout reveal">
+          <div class="about-intro">
+            <p class="section-kicker" data-i18n="about.kicker">ЗНАЙОМСТВО</p>
+            <h2 class="section-title" id="about-title" data-i18n="about.title">Про мене</h2>
+            <p class="about-location">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 21S6 14.8 6 10a6 6 0 1 1 12 0c0 4.8-6 11-6 11Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+              <span data-i18n="about.location">Вінниця, Україна</span>
+            </p>
+          </div>
+
+          <div class="card about-card">
+            <span class="about-quote-mark" aria-hidden="true">&ldquo;</span>
+            <p class="about-text" data-i18n="about.story">
+              Привіт! Я Лариса, живу у Вінниці. За освітою я інженер, понад 10 років працювала у харчовій промисловості (продажі та технології), потім перейшла у веб-розробку та верстку (HTML, CSS, React), а зараз активно розвиваюся в аналітиці даних. Я вірю, що технології мають спрощувати життя. Сьогодні я поєдную свій технічний досвід із сучасними AI-інструментами — це дозволяє створювати якісні сайти й аналітичні рішення значно швидше та доступніше.
+            </p>
+
+            <div class="about-pillars" aria-label="Ключовий досвід">
+              <div class="pillar">
+                <span class="pillar-accent">10+</span>
+                <span class="pillar-label" data-i18n="about.pillar1">років у продажах і технологіях</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-accent">&lt;/&gt;</span>
+                <span class="pillar-label" data-i18n="about.pillar2">HTML, CSS, React</span>
+              </div>
+              <div class="pillar">
+                <span class="pillar-accent">BI + AI</span>
+                <span class="pillar-label" data-i18n="about.pillar3">Power BI, Excel та AI-підхід</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ПОРТФОЛІО ==================== -->
+    <section class="section section-tinted" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="portfolio.kicker">ВИБРАНІ ПРОЄКТИ</p>
+          <h2 class="section-title" id="portfolio-title" data-i18n="portfolio.title">Портфоліо</h2>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Картка 1: Додаток для дихальних практик -->
+          <article class="card portfolio-card reveal">
+            <div class="portfolio-preview preview-breathing" aria-hidden="true">
+              <div class="breath-rings">
+                <span class="ring ring-outer"></span>
+                <span class="ring ring-mid"></span>
+                <span class="ring ring-core">4 · 4 · 4</span>
+              </div>
+              <span class="preview-pill">React / Vite</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="tag">React</span>
+                <span class="tag">Vite</span>
+                <span class="tag" data-i18n="portfolio.item1.tag">Таймер</span>
+              </div>
+              <h3 class="card-title" data-i18n="portfolio.item1.title">
+                Додаток для дихальних практик
+              </h3>
+              <p class="card-text" data-i18n="portfolio.item1.description">
+                Веб-додаток на React/Vite для контролю фаз дихання та таймера.
+              </p>
+              <!-- За потреби додайте посилання на демо або репозиторій:
+              <a href="https://..." class="portfolio-link" target="_blank" rel="noopener noreferrer">Переглянути проєкт →</a>
+              -->
+            </div>
+          </article>
+
+          <!-- Картка 2: Дашборд для громадської організації -->
+          <article class="card portfolio-card reveal reveal-delay-1">
+            <div class="portfolio-preview preview-ngo" aria-hidden="true">
+              <div class="mini-dash">
+                <div class="mini-kpis">
+                  <span class="mini-kpi"><i></i></span>
+                  <span class="mini-kpi"><i></i></span>
+                  <span class="mini-kpi"><i></i></span>
+                </div>
+                <div class="mini-dash-main">
+                  <div class="mini-bars">
+                    <span style="height: 45%"></span>
+                    <span style="height: 75%"></span>
+                    <span style="height: 60%"></span>
+                    <span style="height: 92%"></span>
+                    <span style="height: 70%"></span>
+                  </div>
+                  <div class="mini-donut"></div>
+                </div>
+              </div>
+              <span class="preview-pill">Power BI</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="tag">Power BI</span>
+                <span class="tag" data-i18n="portfolio.item2.tag1">Багатосторінковий</span>
+                <span class="tag" data-i18n="portfolio.item2.tag2">Аналітика</span>
+              </div>
+              <h3 class="card-title" data-i18n="portfolio.item2.title">
+                Дашборд для громадської організації
+              </h3>
+              <p class="card-text" data-i18n="portfolio.item2.description">
+                Багатосторінковий інтерактивний звіт у Power BI з аналізом проєктів, подій та спільноти.
+              </p>
+            </div>
+          </article>
+
+          <!-- Картка 3: Аналіз бестселерів (Power BI) -->
+          <article class="card portfolio-card reveal">
+            <div class="portfolio-preview preview-bestsellers" aria-hidden="true">
+              <div class="mini-analytics">
+                <div class="mini-filters">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <svg class="mini-linechart" viewBox="0 0 220 82" fill="none">
+                  <path
+                    d="M8 66C36 62 46 38 74 42C102 46 116 20 146 26C174 32 188 12 212 10"
+                    stroke="#C86D44"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M8 66C36 62 46 38 74 42C102 46 116 20 146 26C174 32 188 12 212 10V78H8V66Z"
+                    fill="url(#warmArea)"
+                  />
+                  <circle cx="74" cy="42" r="4" fill="#FFFDF9" stroke="#C86D44" stroke-width="2.2" />
+                  <circle cx="146" cy="26" r="4" fill="#FFFDF9" stroke="#C86D44" stroke-width="2.2" />
+                  <circle cx="212" cy="10" r="4.5" fill="#3B2F2F" />
+                  <defs>
+                    <linearGradient id="warmArea" x1="110" y1="10" x2="110" y2="78" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#C86D44" stop-opacity="0.26" />
+                      <stop offset="1" stop-color="#C86D44" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <span class="preview-pill">Power BI</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="tag">Power BI</span>
+                <span class="tag" data-i18n="portfolio.item3.tag1">Очищення даних</span>
+                <span class="tag" data-i18n="portfolio.item3.tag2">Фільтри</span>
+              </div>
+              <h3 class="card-title" data-i18n="portfolio.item3.title">
+                Аналіз бестселерів (Power BI)
+              </h3>
+              <p class="card-text" data-i18n="portfolio.item3.description">
+                Візуалізація та очищення великого набору даних з інтерактивними фільтрами.
+              </p>
+            </div>
+          </article>
+
+          <!-- Картка 4: Цей сайт-візитівка (webpageliubhome) -->
+          <article class="card portfolio-card reveal reveal-delay-1">
+            <div class="portfolio-preview preview-home" aria-hidden="true">
+              <div class="mini-browser">
+                <div class="mini-browser-top">
+                  <span></span><span></span><span></span>
+                  <small>webpageliubhome</small>
+                </div>
+                <div class="mini-browser-body">
+                  <div class="mini-hero-text">
+                    <span class="line-short"></span>
+                    <span class="line-title"></span>
+                    <span class="line-sub"></span>
+                    <span class="line-btn"></span>
+                  </div>
+                  <div class="mini-house-badge">
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="M3.5 11.2L12 4L20.5 11.2"
+                        stroke="#C86D44"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M6.2 9.5V19C6.2 19.6 6.7 20 7.2 20H16.8C17.3 20 17.8 19.6 17.8 19V9.5"
+                        stroke="#3B2F2F"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M10 20V14.8C10 14.3 10.4 13.9 10.9 13.9H13.1C13.6 13.9 14 14.3 14 14.8V20"
+                        stroke="#C86D44"
+                        stroke-width="1.8"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <span class="preview-pill">Web Design</span>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="tag">HTML / CSS / JS</span>
+                <span class="tag" data-i18n="portfolio.item4.tag">Індивідуальний стиль</span>
+              </div>
+              <h3 class="card-title" data-i18n="portfolio.item4.title">
+                Цей сайт-візитівка (webpageliubhome)
+              </h3>
+              <p class="card-text" data-i18n="portfolio.item4.description">
+                Приклад теплого, індивідуального підходу до дизайну.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== КОНТАКТИ ==================== -->
+    <section class="section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="contact-box reveal">
+          <p class="section-kicker" data-i18n="contacts.kicker">ЗВ'ЯЗОК</p>
+          <h2 class="section-title" id="contacts-title" data-i18n="contacts.title">
+            Є ідея або задача? Напишіть мені.
+          </h2>
+          <p class="contact-subtitle" data-i18n="contacts.subtitle">
+            Обговоримо, чим я зможу допомогти — чи то нова сторінка для вашого проєкту, чи то звіт, який наведе лад у даних.
+          </p>
+
+          <!--
+            ПІДКАЗКА: Замініть посилання href нижче на ваші реальні контакти:
+            - Telegram: https://t.me/ваш_нікнейм
+            - LinkedIn: https://www.linkedin.com/in/ваш-профіль/
+            - Email: mailto:ваша.пошта@example.com
+          -->
+          <div class="contact-links">
+            <a
+              href="https://t.me/your_username"
+              class="btn btn-contact btn-contact-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M21.2 4.6L3.6 11.4c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.4-6.6c.5-.3.9-.1.6.2l-8.4 7.6-.3 4.6c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.9-1.3Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span>Telegram</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/your-profile"
+              class="btn btn-contact"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.21 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="mailto:your.email@example.com" class="btn btn-contact">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect
+                  x="3"
+                  y="5"
+                  width="18"
+                  height="14"
+                  rx="2.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="M4 7L12 13L20 7"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== ФУТЕР ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">webpageliubhome</span>
+        <span class="footer-dot" aria-hidden="true">&middot;</span>
+        <span data-i18n="footer.owner">Лариса Любонько</span>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span>
+        <span data-i18n="footer.note">Створено з теплом і увагою до деталей.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
