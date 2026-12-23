@@ -59,23 +59,24 @@ window.SITE_TRANSLATIONS = {
     portfolio: {
       kicker: 'ВИБРАНІ ПРОЄКТИ',
       title: 'Портфоліо',
+      viewGithub: 'Переглянути на GitHub',
       item1: {
         tag: 'Таймер',
         title: 'Додаток для дихальних практик',
         description: 'Веб-додаток на React/Vite для контролю фаз дихання та таймера.'
       },
       item2: {
-        tag1: 'Багатосторінковий',
-        tag2: 'Аналітика',
-        title: 'Дашборд для громадської організації',
-        description:
-          'Багатосторінковий інтерактивний звіт у Power BI з аналізом проєктів, подій та спільноти.'
-      },
-      item3: {
         tag1: 'Очищення даних',
         tag2: 'Фільтри',
         title: 'Аналіз бестселерів (Power BI)',
         description: 'Візуалізація та очищення великого набору даних з інтерактивними фільтрами.'
+      },
+      item3: {
+        tag1: 'Візуалізація',
+        tag2: 'Аналітика',
+        title: 'Аналіз фільмів «Оскар» (Power BI)',
+        description:
+          'Інтерактивний дашборд із візуалізацією номінацій, переможців і трендів кінопремії.'
       },
       item4: {
         tag: 'Індивідуальний стиль',
@@ -151,23 +152,24 @@ window.SITE_TRANSLATIONS = {
     portfolio: {
       kicker: 'SELECTED PROJECTS',
       title: 'Portfolio',
+      viewGithub: 'View on GitHub',
       item1: {
         tag: 'Timer',
         title: 'Breathing Practice App',
         description: 'A React/Vite web app for tracking breathing phases and timers.'
       },
       item2: {
-        tag1: 'Multi-page',
-        tag2: 'Analytics',
-        title: 'NGO Reporting Dashboard',
-        description:
-          'A multi-page interactive Power BI report analyzing projects, events, and community metrics.'
-      },
-      item3: {
         tag1: 'Data cleaning',
         tag2: 'Filters',
         title: 'Best-Selling Books Analysis',
         description: 'Cleaning and visualizing a large dataset in Power BI with interactive filters.'
+      },
+      item3: {
+        tag1: 'Visualization',
+        tag2: 'Analytics',
+        title: 'Oscar Films Analysis (Power BI)',
+        description:
+          'An interactive dashboard visualizing nominations, winners, and trends of the Academy Awards.'
       },
       item4: {
         tag: 'Bespoke design',

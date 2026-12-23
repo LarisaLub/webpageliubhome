@@ -680,12 +680,22 @@ ul {
 
 .portfolio-link {
   margin-top: 1.1rem;
+  align-self: flex-start;
   font-size: 0.92rem;
   font-weight: 600;
   color: var(--accent);
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
+  transition: color var(--transition);
+}
+
+.portfolio-link:hover {
+  color: var(--accent-hover);
+}
+
+.portfolio-link:hover .btn-arrow {
+  transform: translateX(4px);
 }
 
 /* Мініатюри для 4 проєктів портфоліо */
@@ -1093,11 +1103,30 @@ ul {
         rgba(250, 245, 239, 0.56) 100%
       ),
       url('assets/hero-bg.jpg');
-    background-position: 72% center;
+    background-position: center center;
   }
 
   .hero-content {
     max-width: 100%;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .eyebrow,
+  .hero-title,
+  .hero-subtitle,
+  .hero-description {
+    text-align: center;
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    align-items: center;
+    margin-inline: auto;
   }
 
   .menu-toggle {
