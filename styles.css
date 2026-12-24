@@ -8,19 +8,19 @@
   --surface: #FFFDF9;
   --surface-soft: #F7EFE6;
 
-  --accent: #C86D44;
-  --accent-hover: #B15A34;
-  --accent-deep: #964927;
-  --accent-soft: #F1E3D3;
-  --accent-border: rgba(200, 109, 68, 0.28);
+  --accent: #B84A32;
+  --accent-hover: #9A3A25;
+  --accent-deep: #9A3A25;
+  --accent-soft: #F3E0DA;
+  --accent-border: rgba(184, 74, 50, 0.32);
 
   --text: #3B2F2F;
   --text-muted: #5F4E49;
-  --border: rgba(163, 114, 86, 0.22);
+  --border: rgba(163, 105, 86, 0.22);
 
   --shadow-sm: 0 6px 20px rgba(59, 47, 47, 0.05);
   --shadow-md: 0 14px 36px rgba(59, 47, 47, 0.08);
-  --shadow-accent: 0 10px 24px rgba(200, 109, 68, 0.24);
+  --shadow-accent: 0 10px 24px rgba(184, 74, 50, 0.26);
 
   --radius-sm: 12px;
   --radius-md: 20px;
@@ -325,7 +325,7 @@ ul {
 .btn-primary:hover {
   background: var(--accent-hover);
   transform: translateY(-2px);
-  box-shadow: 0 14px 28px rgba(200, 109, 68, 0.3);
+  box-shadow: 0 14px 28px rgba(184, 74, 50, 0.34);
 }
 
 .btn-secondary {
@@ -336,7 +336,8 @@ ul {
 }
 
 .btn-secondary:hover {
-  background: rgba(200, 109, 68, 0.08);
+  background: rgba(184, 74, 50, 0.09);
+  border-color: var(--accent-border);
   color: var(--accent);
   transform: translateY(-1px);
 }
@@ -496,8 +497,14 @@ ul {
   font-weight: 500;
   color: var(--accent);
   background: var(--accent-soft);
+  border: 1px solid transparent;
   padding: 0.28rem 0.72rem;
   border-radius: var(--radius-pill);
+  transition: border-color var(--transition), background var(--transition), color var(--transition);
+}
+
+.card:hover .tag {
+  border-color: var(--accent-border);
 }
 
 /* ==================== ПОСЛУГИ ==================== */
@@ -526,7 +533,7 @@ ul {
   height: 60px;
   flex-shrink: 0;
   border-radius: 16px;
-  background: rgba(200, 109, 68, 0.08);
+  background: rgba(184, 74, 50, 0.09);
   color: var(--accent);
   display: inline-flex;
   align-items: center;
@@ -578,7 +585,7 @@ ul {
   font-family: var(--font-heading);
   font-size: 6rem;
   line-height: 1;
-  color: rgba(200, 109, 68, 0.14);
+  color: rgba(184, 74, 50, 0.14);
   pointer-events: none;
   user-select: none;
 }
@@ -655,13 +662,68 @@ ul {
   position: absolute;
   top: 0.9rem;
   right: 0.9rem;
+  z-index: 2;
   font-size: 0.74rem;
   font-weight: 600;
   color: var(--text);
-  background: rgba(255, 253, 249, 0.88);
+  background: rgba(255, 253, 249, 0.9);
   border: 1px solid var(--border);
   padding: 0.25rem 0.65rem;
   border-radius: var(--radius-pill);
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.portfolio-card:hover .preview-pill {
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.portfolio-img {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.portfolio-img-top {
+  object-position: top center;
+}
+
+.portfolio-card:hover .portfolio-img {
+  transform: scale(1.03);
+}
+
+.preview-gallery-trigger {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  padding: 0;
+  font: inherit;
+  text-align: left;
+  background-color: #161413;
+}
+
+.preview-gallery-trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.portfolio-link-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+.portfolio-link-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
 }
 
 .portfolio-body {
@@ -678,8 +740,15 @@ ul {
   margin-bottom: 0.9rem;
 }
 
+.portfolio-actions {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem 1.35rem;
+}
+
 .portfolio-link {
-  margin-top: 1.1rem;
   align-self: flex-start;
   font-size: 0.92rem;
   font-weight: 600;
@@ -690,8 +759,17 @@ ul {
   transition: color var(--transition);
 }
 
+.portfolio-link-muted {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
 .portfolio-link:hover {
   color: var(--accent-hover);
+}
+
+.portfolio-link-muted:hover {
+  color: var(--accent);
 }
 
 .portfolio-link:hover .btn-arrow {
@@ -721,14 +799,14 @@ ul {
 .ring-outer {
   width: 124px;
   height: 124px;
-  background: rgba(200, 109, 68, 0.12);
-  border: 1px dashed rgba(200, 109, 68, 0.35);
+  background: rgba(184, 74, 50, 0.12);
+  border: 1px dashed rgba(184, 74, 50, 0.35);
 }
 
 .ring-mid {
   width: 90px;
   height: 90px;
-  background: rgba(200, 109, 68, 0.2);
+  background: rgba(184, 74, 50, 0.2);
 }
 
 .ring-core {
@@ -743,10 +821,10 @@ ul {
   font-weight: 600;
   display: grid;
   place-items: center;
-  box-shadow: 0 6px 18px rgba(200, 109, 68, 0.18);
+  box-shadow: 0 6px 18px rgba(184, 74, 50, 0.2);
 }
 
-/* 2. Дашборд для ГО */
+/* 3. Дашборд «Оскар» (резервна мініатюра, доки не додано скриншот) */
 .mini-dash {
   width: 84%;
   max-width: 280px;
@@ -780,7 +858,7 @@ ul {
   width: 60%;
   height: 5px;
   border-radius: 4px;
-  background: rgba(200, 109, 68, 0.55);
+  background: rgba(184, 74, 50, 0.55);
 }
 
 .mini-dash-main {
@@ -803,7 +881,7 @@ ul {
 .mini-bars span {
   flex: 1;
   border-radius: 4px 4px 2px 2px;
-  background: linear-gradient(180deg, #C86D44 0%, #DF9B7B 100%);
+  background: linear-gradient(180deg, #B84A32 0%, #DF8D79 100%);
 }
 
 .mini-bars span:nth-child(4) {
@@ -815,7 +893,7 @@ ul {
   height: 58px;
   margin-inline: auto;
   border-radius: 50%;
-  background: conic-gradient(#C86D44 0 58%, #E4B49A 58% 82%, #3B2F2F 82% 100%);
+  background: conic-gradient(#B84A32 0 58%, #E4A292 58% 82%, #3B2F2F 82% 100%);
   position: relative;
 }
 
@@ -827,7 +905,7 @@ ul {
   background: var(--surface);
 }
 
-/* 3. Аналіз бестселерів */
+/* 2. Аналіз бестселерів */
 .mini-analytics {
   width: 86%;
   max-width: 290px;
@@ -852,7 +930,7 @@ ul {
 
 .mini-filters span:nth-child(1) {
   width: 56px;
-  background: rgba(200, 109, 68, 0.25);
+  background: rgba(184, 74, 50, 0.25);
 }
 
 .mini-filters span:nth-child(2) {
@@ -893,7 +971,7 @@ ul {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: rgba(200, 109, 68, 0.45);
+  background: rgba(184, 74, 50, 0.45);
 }
 
 .mini-browser-top small {
@@ -925,7 +1003,7 @@ ul {
 .line-short {
   width: 42%;
   height: 5px;
-  background: rgba(200, 109, 68, 0.45);
+  background: rgba(184, 74, 50, 0.45);
 }
 
 .line-title {
@@ -1042,6 +1120,201 @@ ul {
 
 .footer-dot {
   color: var(--accent);
+}
+
+/* ==================== ГАЛЕРЕЯ ДАШБОРДУ (LIGHTBOX) ==================== */
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(33, 25, 23, 0.72);
+  backdrop-filter: blur(6px);
+}
+
+.lightbox-dialog {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 1040px);
+  max-height: 92vh;
+  background: var(--surface);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 24px 60px rgba(24, 16, 14, 0.35);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.lightbox-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.35rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.lightbox-counter {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.15rem;
+}
+
+.lightbox-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.lightbox-close {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1.45rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: border-color var(--transition), color var(--transition), background var(--transition);
+}
+
+.lightbox-close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.lightbox-stage {
+  position: relative;
+  background: #141211;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 3.25rem;
+  overflow: hidden;
+  min-height: 240px;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 64vh;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 253, 249, 0.25);
+  background: rgba(59, 47, 47, 0.72);
+  color: #FFFDF9;
+  font-size: 1.55rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.lightbox-nav:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.lightbox-prev {
+  left: 0.75rem;
+}
+
+.lightbox-next {
+  right: 0.75rem;
+}
+
+.lightbox-footer {
+  padding: 0.95rem 1.35rem 1.15rem;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+}
+
+.lightbox-caption {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.lightbox-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.lightbox-tab {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.35rem 0.78rem;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.lightbox-tab:hover {
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.lightbox-tab.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFDF9;
+}
+
+@media (max-width: 640px) {
+  .lightbox {
+    padding: 0.65rem;
+  }
+
+  .lightbox-stage {
+    padding: 0.5rem;
+  }
+
+  .lightbox-nav {
+    width: 34px;
+    height: 34px;
+    font-size: 1.35rem;
+  }
 }
 
 /* ==================== ПОЯВА ЕЛЕМЕНТІВ ==================== */

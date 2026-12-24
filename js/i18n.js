@@ -60,6 +60,7 @@ window.SITE_TRANSLATIONS = {
       kicker: 'ВИБРАНІ ПРОЄКТИ',
       title: 'Портфоліо',
       viewGithub: 'Переглянути на GitHub',
+      viewScreens: 'Переглянути 3 екрани',
       item1: {
         tag: 'Таймер',
         title: 'Додаток для дихальних практик',
@@ -69,19 +70,44 @@ window.SITE_TRANSLATIONS = {
         tag1: 'Очищення даних',
         tag2: 'Фільтри',
         title: 'Аналіз бестселерів (Power BI)',
-        description: 'Візуалізація та очищення великого набору даних з інтерактивними фільтрами.'
+        description: 'Візуалізація та очищення великого набору даних з інтерактивними фільтрами.',
+        imageAlt: 'Скриншот дашборду Power BI — Аналіз бестселерів',
+        openLabel: 'Відкрити галерею скриншотів дашборду бестселерів'
       },
       item3: {
         tag1: 'Візуалізація',
         tag2: 'Аналітика',
         title: 'Аналіз фільмів «Оскар» (Power BI)',
         description:
-          'Інтерактивний дашборд із візуалізацією номінацій, переможців і трендів кінопремії.'
+          'Інтерактивний дашборд із візуалізацією номінацій, переможців, жанрів і касових зборів кінопремії.',
+        imageAlt: 'Скриншот інтерактивного дашборду Power BI — Аналіз фільмів «Оскар»',
+        openLabel: 'Відкрити галерею скриншотів дашборду Оскар'
       },
       item4: {
         tag: 'Індивідуальний стиль',
         title: 'Цей сайт-візитівка (webpageliubhome)',
         description: 'Приклад теплого, індивідуального підходу до дизайну.'
+      }
+    },
+    gallery: {
+      close: 'Закрити галерею',
+      prev: 'Попередній скриншот',
+      next: 'Наступний скриншот',
+      books: {
+        tab1: 'Огляд продажів',
+        tab2: 'Автори та роки',
+        tab3: 'Українська спадщина',
+        caption1: 'Загальні KPI, продажі та кількість книг за жанрами і перелік сучасних бестселерів.',
+        caption2: 'Рейтинг найуспішніших авторів за продажами та динаміка продажів за роками публікації.',
+        caption3: 'Розподіл авторів за жанрами та частка продажів за мовою оригіналу, включно з українською.'
+      },
+      oscar: {
+        tab1: 'Номінації та перемоги',
+        tab2: 'Жанри',
+        tab3: 'Касові збори',
+        caption1: 'Огляд номінацій, переможців, ключових KPI та рейтингу фільмів.',
+        caption2: 'Порівняння бюджетів, прибутковості, динаміки номінацій та режисерів за жанрами.',
+        caption3: 'Звʼязок бюджету й касових зборів та рейтинги студій і режисерів.'
       }
     },
     contacts: {
@@ -153,6 +179,7 @@ window.SITE_TRANSLATIONS = {
       kicker: 'SELECTED PROJECTS',
       title: 'Portfolio',
       viewGithub: 'View on GitHub',
+      viewScreens: 'View 3 screens',
       item1: {
         tag: 'Timer',
         title: 'Breathing Practice App',
@@ -162,19 +189,44 @@ window.SITE_TRANSLATIONS = {
         tag1: 'Data cleaning',
         tag2: 'Filters',
         title: 'Best-Selling Books Analysis',
-        description: 'Cleaning and visualizing a large dataset in Power BI with interactive filters.'
+        description: 'Cleaning and visualizing a large dataset in Power BI with interactive filters.',
+        imageAlt: 'Power BI dashboard screenshot — Best-Selling Books Analysis',
+        openLabel: 'Open Best-Selling Books dashboard screenshot gallery'
       },
       item3: {
         tag1: 'Visualization',
         tag2: 'Analytics',
         title: 'Oscar Films Analysis (Power BI)',
         description:
-          'An interactive dashboard visualizing nominations, winners, and trends of the Academy Awards.'
+          'An interactive dashboard visualizing nominations, winners, genres, and box office trends of the Academy Awards.',
+        imageAlt: 'Power BI interactive dashboard screenshot — Oscar Films Analysis',
+        openLabel: 'Open Oscar dashboard screenshot gallery'
       },
       item4: {
         tag: 'Bespoke design',
         title: 'This Website (webpageliubhome)',
         description: 'An example of a warm, personalized approach to web design.'
+      }
+    },
+    gallery: {
+      close: 'Close gallery',
+      prev: 'Previous screenshot',
+      next: 'Next screenshot',
+      books: {
+        tab1: 'Sales Overview',
+        tab2: 'Authors & Years',
+        tab3: 'Ukrainian Heritage',
+        caption1: 'Overall KPIs, genre sales & book counts, and top modern bestsellers.',
+        caption2: 'Top-selling authors by original language and global sales trends by publication year.',
+        caption3: 'Author distribution by genre and total sales share by original language, including Ukrainian.'
+      },
+      oscar: {
+        tab1: 'Nominees & Wins',
+        tab2: 'Genres',
+        tab3: 'Box Office',
+        caption1: 'Overview of nominations, winners, core KPIs, and top nominated films.',
+        caption2: 'Budget vs. Oscars, genre profitability, nomination trends by year, and directors.',
+        caption3: 'Budget-to-box-office correlation alongside top-grossing studios and directors.'
       }
     },
     contacts: {
